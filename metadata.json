@@ -1,0 +1,8 @@
+
+{
+  "name": "ACS Energy - Electric Fleet Power Solutions",
+  "description": "Premium platform for electric fleet operators to access structured renewable power contracts, reduce costs, and manage energy end-to-end.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
